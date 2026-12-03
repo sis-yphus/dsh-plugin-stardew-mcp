@@ -1,0 +1,18 @@
+# 安装即接线：把 stardew MCP 服务器挂进宿主。
+# 前置条件（README 有完整步骤）：
+#   1. SMAPI 侧 mod：Mods\StardewMCPBridge（游戏里写出 bridge_data.json）
+#   2. MCP 侧服务器：mcp-server\build\index.js
+# 下面的绝对路径按本机写死；换机器改 path 三处即可。
+- insert:
+    - id: stardew-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        transport: stdio
+        serverName: stardew
+        command: 'C:\Program Files\nodejs\node.exe'
+        args:
+          - 'D:\talk\mods\StardewValley-MCP\mcp-server\build\index.js'
+        env:
+          STARDEW_BRIDGE_PATH: 'D:\Steam\steamapps\common\Stardew Valley\Mods\StardewMCPBridge\bridge_data.json'
+          STARDEW_ACTION_DIR: 'D:\Steam\steamapps\common\Stardew Valley\Mods\StardewMCPBridge\actions'
+        failOnStartupError: false
