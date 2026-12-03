@@ -1,0 +1,29 @@
+{
+  "name": "dsh-plugin-stardew-mcp",
+  "version": "0.1.0",
+  "description": "星露谷物语 MCP 桥接：让 AI 通过 SMAPI 读取并操作存档（地点、时间、NPC、背包装备、移动、钓鱼、种地）。 · Stardew Valley MCP bridge for DeepSeek Harness.",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "stardew",
+    "stardew-valley",
+    "smapi",
+    "mcp"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sis-yphus/dsh-plugin-stardew-mcp.git"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "cordis.patch.yml",
+    "README.md"
+  ]
+}
