@@ -1,0 +1,28 @@
+{
+  "name": "YG Local Catalog",
+  "url": "https://github.com/sis-yphus/dsh-plugin-stardew-mcp",
+  "source": "https://github.com/sis-yphus/dsh-plugin-stardew-mcp",
+  "updated": "2026-12-03",
+  "count": 1,
+  "categories": {
+    "fun": { "zh": "游戏与娱乐", "en": "Games & Fun" }
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-stardew-mcp",
+      "owner": "sis-yphus",
+      "url": "https://github.com/sis-yphus/dsh-plugin-stardew-mcp",
+      "page": "https://github.com/sis-yphus/dsh-plugin-stardew-mcp",
+      "category": "fun",
+      "description": {
+        "zh": "星露谷物语 MCP 桥：把游戏状态（时间、天气、地点、体力、金钱、NPC）读成文字交给 AI，提供 25 个 mcp__stardew__* 工具。前置：SMAPI 桥模组放在 Mods\\StardewMCPBridge，本机已编译 mcp-server。",
+        "en": "Stardew Valley MCP bridge: exposes game state (time, weather, location, stamina, money, NPCs) as text for the AI through 25 mcp__stardew__* tools. Needs the SMAPI bridge mod in Mods\\StardewMCPBridge and a locally built mcp-server."
+      },
+      "npm": null,
+      "version": "0.1.0",
+      "stars": 0,
+      "tarball": "https://github.com/sis-yphus/dsh-plugin-stardew-mcp/releases/download/v0.1.0/dsh-plugin-stardew-mcp-0.1.0.tgz",
+      "capabilities": ["shell", "fs-read", "fs-write"]
+    }
+  ]
+}
